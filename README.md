@@ -59,3 +59,13 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+## INSTRUCCIONES DE USO ##
+
+El sistema tiene la funcionalidad de asignar horarios a docentes, siempre y cuando existan en la base de datos.
+
+Para efectos de ejemplo se hizo uso de juan.perez@universidad.edu
+Tambien debe existir una asignatura creada para poder asignarle un horario al docente.
+En el archivo de nombre Parte1_HG.sql se dejan todas las sentencias utilizadas para el uso y creacion tanto de la base de datos como de las tablas, procedimientos almacenados y vista.
+Tambien quedan unos ejemplos de consultas
